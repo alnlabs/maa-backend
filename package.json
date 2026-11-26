@@ -1,0 +1,16 @@
+{
+  "name": "platform-backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "db:start": "supabase start",
+    "db:stop": "supabase stop",
+    "db:reset": "supabase db reset",
+    "db:push:staging": "bash scripts/push-staging.sh",
+    "db:push:live": "bash scripts/push-live.sh",
+    "db:seed:staging": "bash scripts/seed-staging.sh",
+    "db:test:isolation": "bash scripts/run-isolation.sh",
+    "contract:typecheck": "npm --prefix contract run typecheck",
+    "test": "npm run db:test:isolation"
+  }
+}

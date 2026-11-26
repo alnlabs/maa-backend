@@ -1,0 +1,3 @@
+# Copy to projects.local (gitignored) and fill from each Supabase dashboard.
+STAGING_PROJECT_REF=
+LIVE_PROJECT_REF=
